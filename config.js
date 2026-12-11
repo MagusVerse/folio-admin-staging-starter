@@ -4,9 +4,10 @@ self.MV_CONFIG = {
   "code": "https://code.admin.staging.folio.magusverse.com",
   "domain": "admin.staging.folio.magusverse.com",
   "entry": "admin.html",
-  "key_id": "83ADF171B10D99DE",
+  "env": "staging",
+  "key_id": "004554E9C3D4EF36",
   "name": "folio-admin-staging-starter",
-  "public_key": "RWTemQ2xcfGtgxZMSgEljqm5LcG/oaFDKvAenL2o0NnT7rjxJnIHJTiq",
+  "public_key": "RWQ279TD6VRFAKnKSiBtpYj/vtjx0zY0ODpPu+8ayjuYdX66Lv/zJ6SK",
   "target": "admin",
   "title": "MagusFolio admin"
 };
